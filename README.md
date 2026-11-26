@@ -22,6 +22,7 @@ Methodology
 2. Power BI: Developed an interactive dashboard to track funnel conversion, customer drop-offs, client performance and revenue opportunities.
 3. Python: Built a revenue optimization model to simulate conversion improvements and estimate their potential financial impact.
 4. A/B Testing: Designed a simulated experiment to evaluate a proposed customer engagement strategy using statistical hypothesis testing.
+   
    Skills:
 1. SQL: CTEs, Joins, Case, aggregate functions
 2. Power BI: Dax, writing functions, ETL, calculated columns, data visualization, data modeling
@@ -38,6 +39,7 @@ Business Recommendations:
 3. Simplify workflow instructions and introduce a progress bar to improve customer engagement.
 4. Improve bank login guidance and investigate connection failures to reduce drop-offs.
    These improvements target the major conversion bottlenecks and could increase order completion, improve customer experience and generate additional revenue.
+
    
    Next Steps:
 1. Conduct A/B testing on workflow improvements and customer reminders.
