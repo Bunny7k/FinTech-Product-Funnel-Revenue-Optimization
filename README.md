@@ -1,4 +1,5 @@
 FinTech Product Funnel & Revenue Optimization
+
 Executive Summary
 Low order conversion is a major business concern for SaaS FinTech companies, as revenue is directly linked to successfully completed orders. Using SQL, Python and Power BI, I analyzed order status data and developed a dashboard to track customer progression through the product funnel.
 The analysis identified workflow entry and successful bank connection as the two major revenue improvement opportunities. Based on these findings, I recommend the following product improvements:
@@ -11,6 +12,9 @@ The analysis identified workflow entry and successful bank connection as the two
    The objective of this project is to identify where customers are dropping out of the workflow, understand client-level conversion performance and recommend business solutions to improve order completion and revenue.
 
 Order Completion Flowchart
+<img width="1252" height="712" alt="image" src="https://github.com/user-attachments/assets/108d5934-2390-40a8-8b3b-7e7d048f8f97" />
+
+
 
 Methodology
 
@@ -19,23 +23,24 @@ Methodology
 3. Python: Built a revenue optimization model to simulate conversion improvements and estimate their potential financial impact.
 4. A/B Testing: Designed a simulated experiment to evaluate a proposed customer engagement strategy using statistical hypothesis testing.
    Skills:
-5. SQL: CTEs, Joins, Case, aggregate functions
-6. Power BI: Dax, writing functions, ETL, calculated columns, data visualization, data modeling
-7. Python: Pandas, Matplotlib, Numpy, Writing functions, building a product funnel, statistics
+1. SQL: CTEs, Joins, Case, aggregate functions
+2. Power BI: Dax, writing functions, ETL, calculated columns, data visualization, data modeling
+3. Python: Pandas, Matplotlib, Numpy, Writing functions, building a product funnel, statistics
    Results & Business Recommendations:
    The Power BI dashboard provides product and sales stakeholders with visibility into the overall product funnel and individual client performance, enabling self-service analytics and reducing dependency on manual reporting. The analysis revealed that 43.67% of orders drop off before entering the workflow, while 42.78% of bank login attempts do not result in successful connections. According to the Python revenue optimization model, improving both stages by 1 percentage point could generate ₹3.65 lakh in additional annual revenue, while a targeted 3-percentage-point improvement in workflow entry alone could drive 5.33% revenue growth, equivalent to ₹5.46 lakh annually.
+<img width="3000" height="1500" alt="revenue_optimization" src="https://github.com/user-attachments/assets/38528bb5-79c9-413d-a37d-aed245853912" />
 
 Because the biggest revenue impacts will likely come from increasing the user interaction rate & completed login attempts, I recommend a few product adjustments:
 
 Business Recommendations:
-
 1. Send inactive users reminder emails and texts to encourage them to enter the platform to complete their order.
 2. Collaborate with banking clients to educate customers about the verification process and its benefits.
 3. Simplify workflow instructions and introduce a progress bar to improve customer engagement.
 4. Improve bank login guidance and investigate connection failures to reduce drop-offs.
    These improvements target the major conversion bottlenecks and could increase order completion, improve customer experience and generate additional revenue.
+   
    Next Steps:
-5. Conduct A/B testing on workflow improvements and customer reminders.
-6. Educate clients and customers about the verification process.
-7. Monitor email and SMS open and click-through rates.
-8. Track conversion rates and measure revenue impact after implementation.
+1. Conduct A/B testing on workflow improvements and customer reminders.
+2. Educate clients and customers about the verification process.
+3. Monitor email and SMS open and click-through rates.
+4. Track conversion rates and measure revenue impact after implementation.
