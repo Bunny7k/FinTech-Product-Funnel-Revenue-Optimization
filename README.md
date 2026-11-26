@@ -1,6 +1,6 @@
-FinTech Product Funnel & Revenue Optimization
+# FinTech Product Funnel & Revenue Optimization
 
-Executive Summary
+## Executive Summary
 Low order conversion is a major business concern for SaaS FinTech companies, as revenue is directly linked to successfully completed orders. Using SQL, Python and Power BI, I analyzed order status data and developed a dashboard to track customer progression through the product funnel.
 The analysis identified workflow entry and successful bank connection as the two major revenue improvement opportunities. Based on these findings, I recommend the following product improvements:
 
@@ -11,7 +11,7 @@ The analysis identified workflow entry and successful bank connection as the two
    Completed financial verification orders are a key source of revenue for the SaaS FinTech business. However, a significant number of customers do not complete the verification process, resulting in potential revenue loss.
    The objective of this project is to identify where customers are dropping out of the workflow, understand client-level conversion performance and recommend business solutions to improve order completion and revenue.
 
-Order Completion Flowchart
+### Order Completion Flowchart
 <img width="1252" height="712" alt="image" src="https://github.com/user-attachments/assets/108d5934-2390-40a8-8b3b-7e7d048f8f97" />
 
 
@@ -32,7 +32,7 @@ Order Completion Flowchart
 
 Because the biggest revenue impacts will likely come from increasing the user interaction rate & completed login attempts, I recommend a few product adjustments:
 
-Business Recommendations:
+### Business Recommendations:
 1. Send inactive users reminder emails and texts to encourage them to enter the platform to complete their order.
 2. Collaborate with banking clients to educate customers about the verification process and its benefits.
 3. Simplify workflow instructions and introduce a progress bar to improve customer engagement.
