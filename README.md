@@ -16,14 +16,13 @@ Order Completion Flowchart
 
 
 
-Methodology
-
+### Methodology
 1. SQL: Extracted, transformed and aggregated order status data from a PostgreSQL database to identify the maximum stage reached by each order.
 2. Power BI: Developed an interactive dashboard to track funnel conversion, customer drop-offs, client performance and revenue opportunities.
 3. Python: Built a revenue optimization model to simulate conversion improvements and estimate their potential financial impact.
 4. A/B Testing: Designed a simulated experiment to evaluate a proposed customer engagement strategy using statistical hypothesis testing.
    
-   Skills:
+### Skills:
 1. SQL: CTEs, Joins, Case, aggregate functions
 2. Power BI: Dax, writing functions, ETL, calculated columns, data visualization, data modeling
 3. Python: Pandas, Matplotlib, Numpy, Writing functions, building a product funnel, statistics
@@ -39,9 +38,8 @@ Business Recommendations:
 3. Simplify workflow instructions and introduce a progress bar to improve customer engagement.
 4. Improve bank login guidance and investigate connection failures to reduce drop-offs.
    These improvements target the major conversion bottlenecks and could increase order completion, improve customer experience and generate additional revenue.
-
-   
-   Next Steps:
+  
+### Next Steps:
 1. Conduct A/B testing on workflow improvements and customer reminders.
 2. Educate clients and customers about the verification process.
 3. Monitor email and SMS open and click-through rates.
