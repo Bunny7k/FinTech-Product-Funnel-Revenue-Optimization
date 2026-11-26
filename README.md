@@ -12,8 +12,7 @@ The analysis identified workflow entry and successful bank connection as the two
    The objective of this project is to identify where customers are dropping out of the workflow, understand client-level conversion performance and recommend business solutions to improve order completion and revenue.
 
 ## Order Completion Flowchart
-![Order Completion Flowchart](Power%20BI/Order_Completion_Flowchart.png)
-
+<img width="1252" height="712" alt="image" src="https://github.com/user-attachments/assets/66a00485-6822-4049-be26-97e95afeea93" />
 
 
 ### Methodology
@@ -28,11 +27,13 @@ The analysis identified workflow entry and successful bank connection as the two
 3. Python: Pandas, Matplotlib, Numpy, Writing functions, building a product funnel, statistics
 
 ## Power BI dashboard:
-![Dashboard Preview](Power%20BI/Dashboard_Preview.png)
+<img width="1307" height="732" alt="image" src="https://github.com/user-attachments/assets/b29ab71b-df1f-4634-ab43-dad0866b89bc" />
+
 
 ## Results & Business Recommendations:
    The Power BI dashboard provides product and sales stakeholders with visibility into the overall product funnel and individual client performance, enabling self-service analytics and reducing dependency on manual reporting. The analysis revealed that 43.67% of orders drop off before entering the workflow, while 42.78% of bank login attempts do not result in successful connections. According to the Python revenue optimization model, improving both stages by 1 percentage point could generate ₹3.65 lakh in additional annual revenue, while a targeted 3-percentage-point improvement in workflow entry alone could drive 5.33% revenue growth, equivalent to ₹5.46 lakh annually.
-![Revenue Optimization](Python/revenue_optimization.png)
+<img width="3000" height="1500" alt="revenue_optimization" src="https://github.com/user-attachments/assets/6274c9ad-7c7a-4522-a1d2-9197f5680788" />
+
 
 Since workflow entry and successful bank connection offer the highest potential revenue gains, I recommend the following product improvements:
 ## Business Recommendations:
